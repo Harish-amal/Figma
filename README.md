@@ -261,7 +261,7 @@ document.getElementById("registrationForm")
 ## OUTPUT:
 
 <img width="1917" height="1007" alt="image" src="https://github.com/user-attachments/assets/f8900af2-43b7-44d2-9582-7d239ffd8b3a" />
-<img width="1887" height="896" alt="image" src="https://github.com/user-attachments/assets/f870e6d7-2e2d-4410-8806-d852eb840b94" />
+<img width="1887" height="901" alt="image" src="https://github.com/user-attachments/assets/adeabac7-75a6-44d1-b8f6-b312a56e00ee" />
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
