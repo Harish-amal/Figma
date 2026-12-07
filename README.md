@@ -34,7 +34,7 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
-###index.html
+index.html
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -202,7 +202,62 @@ Select the specific frame while generating code using Anima plugin.
 </body>
 </html>
 ```
+style.css
+```
 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    scroll-behavior: smooth;
+}
+
+.hero {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    padding: 100px 20px;
+}
+
+.registration-box {
+    max-width: 550px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.card {
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    margin-top: 50px;
+}
+```
+script.js
+```
+
+document.getElementById("registrationForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let college = document.getElementById("college").value;
+    let selectedEvent = document.getElementById("event").value;
+
+    if (name && email && phone && college && selectedEvent) {
+
+        document.getElementById("successMessage")
+        .classList.remove("d-none");
+
+        this.reset();
+
+    }
+});
+```
 ## OUTPUT:
 
 
